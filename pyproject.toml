@@ -1,0 +1,20 @@
+[project]
+name = "stock-advisory"
+version = "0.1.0"
+description = "株価監視・売買アドバイスエージェント（日本株・米国株対応 / テクニカル + ファンダメンタル + AI分析）"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=1.0.0",
+    "yfinance>=0.2.40",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "rich>=13.0.0",
+    "python-dotenv>=1.0.0",
+    "streamlit>=1.40.0",
+    "plotly>=5.24.0",
+    "xlrd>=2.0.2",
+]
+
+[tool.uv]
+package = false

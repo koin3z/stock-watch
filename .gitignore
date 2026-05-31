@@ -1,0 +1,20 @@
+# 環境変数（APIキー）
+.env
+
+# uv / Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# JPX からダウンロードする中間ファイル（build_universes.py が再生成）
+data_j.xls
+
+# ログファイル
+*.log
+
+# 個人のポートフォリオデータ・管理銘柄
+holdings.csv
+watchlist.csv
+nikkei225.csv
+topix.csv
+tse_standard.csv
